@@ -1,0 +1,40 @@
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application*.local.properties
+**/src/main/resources/application.properties
+!**/src/main/resources/application.properties.example
+
+# Logs and generated files
+*.log
+*.tmp
+
+# Editors and operating-system metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Eclipse workspace and metadata
+**/.metadata/
+**/.settings/
+**/.project
+**/.classpath
+**/.factorypath
+**/.apt_generated/
+**/.springBeans
+**/.sts4-cache/
+
+# Java build output
+**/target/
+**/build/
+
+# IDE and Postman local state
+.postman/
+postman/.postman/

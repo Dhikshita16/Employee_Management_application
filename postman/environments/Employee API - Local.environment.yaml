@@ -1,0 +1,13 @@
+name: Employee API - Local
+values:
+  - key: base_url
+    value: 'http://localhost:8080'
+    enabled: true
+  - key: username
+    value: ''
+    type: secret
+    enabled: true
+  - key: password
+    value: ''
+    type: secret
+    enabled: true
